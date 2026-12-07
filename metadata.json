@@ -1,0 +1,6 @@
+{
+  "name": "Deea — Andrea Veletean Voice Assistant",
+  "description": "Minimalist trilingual voice assistant Deea for Andrea Veletean, speaking English, French, and Romanian with a warm female voice.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
